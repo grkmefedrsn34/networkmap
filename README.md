@@ -1,5 +1,9 @@
 # netmap
 
+> 🌱 **Open source and open to contributions!** Bug reports, feature ideas
+> and pull requests are all welcome — see [CONTRIBUTING.md](CONTRIBUTING.md)
+> for how to get started.
+
 Yerel ağınızı haritalayan basit bir komut satırı aracı. `nmap` ile aktif
 cihazları keşfeder; isteğe bağlı olarak **MikroTik RouterOS API** (DHCP
 lease + ARP tablosu) ve **UniFi Controller API** (bağlı istemciler +
@@ -130,3 +134,10 @@ netmap-tool/
 ## Yasal uyarı
 
 Bu araç **yalnızca yönetiminden sorumlu olduğunuz veya tarama için yazılı izniniz olan ağlarda** kullanılmalıdır. Başka birinin ağını izinsiz taramak, bulunduğunuz ülkenin bilişim suçları mevzuatına (Türkiye'de TCK md. 243-245) göre suç teşkil edebilir.
+
+## Contributing
+
+This project is open source and under active development. Whether it's a
+bug report, a new integration (another router/controller vendor), a
+documentation fix, or just an idea — see [CONTRIBUTING.md](CONTRIBUTING.md)
+for details on how to get involved.
