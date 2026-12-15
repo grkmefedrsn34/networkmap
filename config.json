@@ -1,0 +1,20 @@
+{
+  "_comment": "Bu dosyayı 'config.json' olarak kopyalayıp kendi bilgilerinizi girin. config.json'u asla git'e eklemeyin / paylaşmayın.",
+
+  "mikrotik": {
+    "enabled": false,
+    "host": "192.168.1.1",
+    "port": 8728,
+    "username": "netmap-ro",
+    "password": "CHANGE_ME"
+  },
+
+  "unifi": {
+    "enabled": false,
+    "base_url": "https://192.168.1.5",
+    "site": "default",
+    "username": "netmap-ro",
+    "password": "CHANGE_ME",
+    "verify_ssl": false
+  }
+}
